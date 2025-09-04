@@ -1,0 +1,9 @@
+# ignore chroma_db and chroma_db_small folders
+/Vector_DB/chroma_db/
+/Vector_DB/chroma_db_small/
+
+# ignore env so people stop pushing their api keys
+/Vector_DB/.env
+
+# ignore pycache files
+*.pyc
